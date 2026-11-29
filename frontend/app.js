@@ -558,7 +558,7 @@
               ${canVerify ? '<button class="btn-ghost" style="font-size:12px;" onclick="PalmApp.navigate(\'hcp-connectivity\')"><span class="material-symbols-outlined" style="font-size:16px;">sync</span> Verify Sync</button>' : ''}
             </div>
           </div>
-          <main id="content-container">
+          <main id="content-container" style="padding-bottom:80px;">
             <div class="page-loading" style="min-height:400px; display:flex; align-items:center; justify-content:center; color:var(--secondary); font-size:13px;">Loading…</div>
           </main>
         </div>

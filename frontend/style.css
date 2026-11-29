@@ -458,7 +458,7 @@ a.system-link:hover {
   border: 1px solid var(--hairline-divider);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-level-1);
-  overflow: hidden;
+  overflow: visible;
 }
 .exec-panel-header {
   padding: 16px 20px;
@@ -471,6 +471,7 @@ a.system-link:hover {
 .exec-table-wrap {
   width: 100%;
   overflow-x: auto;
+  overflow-y: hidden;
 }
 .exec-table {
   width: 100%;
